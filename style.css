@@ -1,0 +1,22 @@
+.left{
+    height: fit-content;
+    background: rgb(220, 140, 140);
+}
+.hero img{
+    width:80% ;
+    height: 700px;
+    transform: translateX(150px);
+}
+textarea,input{
+    background: rgb(237, 234, 234);
+    border: 0;
+}
+button{
+    background: rgb(220, 140, 140);
+}
+.icon i{
+    background: black;
+    border-radius: 50%;
+    width: 60px;
+    height: 65px;
+}
